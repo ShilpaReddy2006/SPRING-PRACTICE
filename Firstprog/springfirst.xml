@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://springframework.org"
+       xmlns:xsi="http://w3.org"
+       xsi:schemaLocation="http://springframework.org
+       http://springframework.org/spring-beans.xsd">
+<bean id="vehicle" class="Spring.Firstprog.Car">
+</bean>
+</beans>
